@@ -10,7 +10,7 @@ export const mapTilesOptions = [
 	{
 		id: "osm",
 		label: "OpenStreetMap",
-		url: (x, y, z) => `https://a.tile.openstreetmap.org/${z}/${x}/${y}.png`,
+		url: (x, y, z) => `https://tile.openstreetmap.org/${z}/${x}/${y}.png`,
 		attribution: `Map tiles by <a target="_blank" href="http://openstreetmap.org/copyright">OpenStreetMap contributors</a>.`,
 		maxZoom: 19
 	},
